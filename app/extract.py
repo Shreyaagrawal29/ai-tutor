@@ -1,7 +1,9 @@
+
 import re
 import pymupdf
 
 NOISE = re.compile(r"^(Reprint \d{4}-\d{2}|SCIENCE|SOUND|OUND|\d{1,3})$", re.I)
+
 
 def _dedupe_lines(text):
     out = []
@@ -13,13 +15,19 @@ def _dedupe_lines(text):
         out.append(ln)
     return "\n".join(out)
 
+
 def extract_pages(pdf_path):
     try:
-        doc = pymupdf.open(pdf_path)
+        if isinstance(pdf_path, (bytes, bytearray)):
+            doc = pymupdf.open(stream=pdf_path, filetype="pdf")
+        else:
+            doc = pymupdf.open(pdf_path)
     except Exception as e:
         raise ValueError(f"Not a valid PDF: {e}")
+
     if doc.page_count == 0:
         raise ValueError("PDF has no pages")
+
     pages = []
     for i, page in enumerate(doc, start=1):
         mid = page.rect.width / 2
@@ -33,6 +41,8 @@ def extract_pages(pdf_path):
         text = _dedupe_lines("\n".join(b[4] for b in blocks))
         if text:
             pages.append({"page": i, "text": text})
+
     if sum(len(p["text"]) for p in pages) < 200:
         raise ValueError("No extractable text (scanned PDF?). OCR is not supported.")
+
     return pages
