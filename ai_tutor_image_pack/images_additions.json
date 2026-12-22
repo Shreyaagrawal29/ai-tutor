@@ -1,0 +1,77 @@
+[
+  {
+    "id": "img003",
+    "filename": "tuning_fork_compression.jpg",
+    "title": "Tuning Fork and Sound Waves",
+    "description": "A vibrating tuning fork creates a longitudinal sound wave with regions of compression and rarefaction. The diagram labels the direction of wave propagation.",
+    "keywords": [
+      "tuning fork",
+      "vibration",
+      "sound production",
+      "sound waves",
+      "compression",
+      "rarefaction",
+      "longitudinal wave"
+    ]
+  },
+  {
+    "id": "img004",
+    "filename": "musical_instruments_vibration.jpg",
+    "title": "Vibrations in Musical Instruments",
+    "description": "A comparison chart showing the vibrating parts of a sitar, flute and drum: strings, air column and membrane.",
+    "keywords": [
+      "musical instruments",
+      "sitar",
+      "flute",
+      "drum",
+      "vibrating strings",
+      "vibrating air",
+      "vibrating membrane",
+      "sound production"
+    ]
+  },
+  {
+    "id": "img005",
+    "filename": "school_bell_vibration.jpg",
+    "title": "School Bell Vibration",
+    "description": "A hammer strikes a hanging school bell. The bell vibrates and produces sound waves around it.",
+    "keywords": [
+      "school bell",
+      "bell",
+      "hammer",
+      "striking",
+      "vibration",
+      "sound production",
+      "sound waves"
+    ]
+  },
+  {
+    "id": "img006",
+    "filename": "stretched_rubber_band_vibration.jpg",
+    "title": "Sound from a Stretched Rubber Band",
+    "description": "A stretched rubber band is plucked and moves back and forth, demonstrating that vibration produces sound.",
+    "keywords": [
+      "rubber band",
+      "plucking",
+      "vibration",
+      "back and forth motion",
+      "sound production",
+      "stretched string"
+    ]
+  },
+  {
+    "id": "img007",
+    "filename": "vocal_cords_vibration.jpg",
+    "title": "Vocal Cords Produce Sound",
+    "description": "Air from the lungs passes through the vocal cords, causing them to vibrate and produce sound.",
+    "keywords": [
+      "vocal cords",
+      "voice",
+      "human voice",
+      "lungs",
+      "air",
+      "vibration",
+      "sound production"
+    ]
+  }
+]
